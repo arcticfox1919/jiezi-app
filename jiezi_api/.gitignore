@@ -1,7 +1,22 @@
-# https://dart.dev/guides/libraries/private-files
-# Created by `dart pub`
+# Dart library artifacts (https://dart.dev/tools/pub/private-files)
 .dart_tool/
+.packages
+.pub/
+.pub-cache/
+/pubspec.lock
+pubspec_overrides.yaml
+/build/
+/coverage/
+/doc/api/
 
-# Avoid committing pubspec.lock for library packages; see
-# https://dart.dev/guides/libraries/private-files#pubspeclock.
-pubspec.lock
+# IntelliJ IDEA and Android Studio
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Local logs and test output
+*.log
+/test_output*.txt
+.DS_Store
+*.swp
