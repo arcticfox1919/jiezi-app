@@ -1,0 +1,158 @@
+00:00 +0: loading test/core/asset_uri_resolver_test.dart
+00:00 +0: test/core/asset_uri_resolver_test.dart: isAssetUri recognises asset URI
+00:00 +1: test/core/background_parser_test.dart: BackgroundParser parse returns blocks for small document synchronously
+00:00 +2: test/core/background_parser_test.dart: BackgroundParser parse returns blocks for small document synchronously
+00:00 +3: test/core/background_parser_test.dart: BackgroundParser parse returns blocks for small document synchronously
+00:00 +4: test/core/background_parser_test.dart: BackgroundParser parse returns blocks for small document synchronously
+00:00 +5: test/core/background_parser_test.dart: BackgroundParser parse returns blocks for small document synchronously
+00:00 +6: test/core/background_parser_test.dart: BackgroundParser parse returns blocks for small document synchronously
+00:00 +7: test/core/background_parser_test.dart: BackgroundParser parse returns blocks for small document synchronously
+00:00 +8: test/core/background_parser_test.dart: BackgroundParser parse returns blocks for small document synchronously
+00:00 +9: test/core/background_parser_test.dart: BackgroundParser parse returns blocks for small document synchronously
+00:00 +10: test/core/asset_uri_resolver_test.dart: resolveAssetUrisInLine resolves image URI
+00:00 +11: test/core/asset_uri_resolver_test.dart: resolveAssetUrisInLine resolves image URI
+00:00 +12: test/core/background_parser_test.dart: BackgroundParser parse handles multi-block document
+00:00 +13: test/core/asset_uri_resolver_test.dart: resolveAssetUrisInLine resolves link URI
+00:00 +14: test/core/background_parser_test.dart: BackgroundParser isolateThreshold can be configured
+00:00 +15: test/core/background_parser_test.dart: BackgroundParser isolateThreshold can be configured
+00:00 +16: test/core/asset_uri_resolver_test.dart: resolveAssetUrisInLine resolves multiple URIs on one line
+00:00 +17: test/core/background_parser_test.dart: BackgroundParser parse works for document above threshold via isolate
+00:00 +18: test/core/background_parser_test.dart: BackgroundParser parse works for document above threshold via isolate
+00:00 +19: test/core/block_parser_test.dart: BlockParser full parse empty buffer yields one blank block
+00:00 +20: test/core/block_parser_test.dart: BlockParser full parse single paragraph
+00:00 +21: test/core/block_parser_test.dart: BlockParser full parse ATX headings h1 through h6
+00:00 +22: test/core/block_parser_test.dart: BlockParser full parse fenced code block with language
+00:00 +23: test/core/block_parser_test.dart: BlockParser full parse fenced code block without language
+00:00 +24: test/core/block_parser_test.dart: BlockParser full parse tilde fenced code block
+00:00 +25: test/core/block_parser_test.dart: BlockParser full parse block quote
+00:00 +26: test/core/block_parser_test.dart: BlockParser full parse unordered list
+00:00 +27: test/core/block_parser_test.dart: BlockParser full parse ordered list
+00:00 +28: test/core/block_parser_test.dart: BlockParser full parse thematic break
+00:00 +29: test/core/line_buffer_test.dart: LineBuffer creation fromText with empty string yields one empty line
+00:00 +30: test/core/line_buffer_test.dart: LineBuffer creation fromText with empty string yields one empty line
+00:00 +31: test/core/line_buffer_test.dart: LineBuffer creation fromText with empty string yields one empty line
+00:00 +32: test/core/line_buffer_test.dart: LineBuffer creation fromText with empty string yields one empty line
+00:00 +33: test/core/line_buffer_test.dart: LineBuffer creation fromText with empty string yields one empty line
+00:00 +34: test/core/line_buffer_test.dart: LineBuffer creation fromText with empty string yields one empty line
+00:00 +35: test/core/line_buffer_test.dart: LineBuffer creation fromText with empty string yields one empty line
+00:00 +36: test/core/line_buffer_test.dart: LineBuffer creation fromText with empty string yields one empty line
+00:00 +37: test/core/line_buffer_test.dart: LineBuffer creation fromText with empty string yields one empty line
+00:00 +38: test/core/line_buffer_test.dart: LineBuffer creation fromText with empty string yields one empty line
+00:00 +39: test/core/block_parser_test.dart: BlockParser incremental update modify a heading keeps other blocks stable
+00:00 +40: test/core/line_buffer_test.dart: LineBuffer creation fromText splits on newlines
+00:00 +41: test/core/block_parser_test.dart: BlockParser incremental update incremental result matches full re-parse
+00:00 +42: test/core/block_parser_test.dart: BlockParser incremental update incremental result matches full re-parse
+00:00 +43: test/core/line_buffer_test.dart: LineBuffer creation fromLines copies the list
+00:00 +44: test/core/block_parser_test.dart: BlockParser line ranges are contiguous blocks cover all lines without gaps or overlaps
+00:00 +45: test/core/block_parser_test.dart: BlockParser line ranges are contiguous blocks cover all lines without gaps or overlaps
+00:00 +46: test/core/line_buffer_test.dart: LineBuffer creation empty factory creates one empty line
+00:00 +47: test/core/line_buffer_test.dart: LineBuffer read API text round-trips
+00:00 +48: test/core/line_buffer_test.dart: LineBuffer read API length includes newline separators
+00:00 +49: test/core/line_buffer_test.dart: LineBuffer read API lineLength returns character count
+00:00 +50: test/core/line_buffer_test.dart: LineBuffer read API textInRange same line
+00:00 +51: test/core/line_buffer_test.dart: LineBuffer read API textInRange multi-line
+00:00 +52: test/core/line_tokenizer_test.dart: LineTokenizer plain text plain text produces single text token
+00:00 +53: test/core/line_tokenizer_test.dart: LineTokenizer plain text plain text produces single text token
+00:00 +54: test/core/line_tokenizer_test.dart: LineTokenizer plain text plain text produces single text token
+00:00 +55: test/core/line_tokenizer_test.dart: LineTokenizer plain text plain text produces single text token
+00:00 +56: test/core/line_tokenizer_test.dart: LineTokenizer plain text plain text produces single text token
+00:00 +57: test/core/line_tokenizer_test.dart: LineTokenizer plain text plain text produces single text token
+00:00 +58: test/core/line_tokenizer_test.dart: LineTokenizer plain text plain text produces single text token
+00:00 +59: test/core/line_tokenizer_test.dart: LineTokenizer plain text plain text produces single text token
+00:00 +60: test/core/line_tokenizer_test.dart: LineTokenizer plain text plain text produces single text token
+00:00 +61: test/core/line_tokenizer_test.dart: LineTokenizer plain text plain text produces single text token
+00:00 +62: test/core/line_tokenizer_test.dart: LineTokenizer plain text plain text produces single text token
+00:00 +63: test/core/line_tokenizer_test.dart: LineTokenizer plain text plain text produces single text token
+00:00 +64: test/core/line_tokenizer_test.dart: LineTokenizer plain text plain text produces single text token
+00:00 +65: test/core/line_tokenizer_test.dart: LineTokenizer plain text plain text produces single text token
+00:00 +66: test/core/line_tokenizer_test.dart: LineTokenizer plain text plain text produces single text token
+00:00 +67: test/core/line_tokenizer_test.dart: LineTokenizer plain text plain text produces single text token
+00:00 +68: test/core/line_tokenizer_test.dart: LineTokenizer plain text plain text produces single text token
+00:00 +69: test/core/line_tokenizer_test.dart: LineTokenizer plain text plain text produces single text token
+00:00 +70: test/core/line_tokenizer_test.dart: LineTokenizer plain text plain text produces single text token
+00:00 +71: test/core/line_tokenizer_test.dart: LineTokenizer plain text plain text produces single text token
+00:00 +72: test/core/line_tokenizer_test.dart: LineTokenizer plain text plain text produces single text token
+00:00 +73: test/core/wiki_link_syntax_test.dart: parseWikiLinks simple link
+00:00 +74: test/core/wiki_link_syntax_test.dart: parseWikiLinks simple link
+00:00 +75: test/core/wiki_link_syntax_test.dart: parseWikiLinks simple link
+00:00 +76: test/core/wiki_link_syntax_test.dart: parseWikiLinks simple link
+00:00 +77: test/core/wiki_link_syntax_test.dart: parseWikiLinks simple link
+00:00 +78: test/core/wiki_link_syntax_test.dart: parseWikiLinks simple link
+00:00 +79: test/core/wiki_link_syntax_test.dart: parseWikiLinks simple link
+00:00 +80: test/core/wiki_link_syntax_test.dart: parseWikiLinks simple link
+00:00 +81: test/core/wiki_link_syntax_test.dart: parseWikiLinks simple link
+00:00 +82: test/core/wiki_link_syntax_test.dart: parseWikiLinks simple link
+00:00 +83: test/core/wiki_link_syntax_test.dart: parseWikiLinks simple link
+00:00 +84: test/core/wiki_link_syntax_test.dart: parseWikiLinks simple link
+00:00 +85: test/core/wiki_link_syntax_test.dart: parseWikiLinks simple link
+00:00 +86: test/core/wiki_link_syntax_test.dart: parseWikiLinks simple link
+00:00 +87: test/core/line_tokenizer_test.dart: LineTokenizer fenced code blocks lines inside fence are inline code
+00:00 +88: test/core/wiki_link_syntax_test.dart: parseWikiLinks link with display text
+00:00 +89: test/core/line_tokenizer_test.dart: LineTokenizer fenced code blocks fence closing restores normal state
+00:00 +90: test/core/wiki_link_syntax_test.dart: parseWikiLinks multiple links in one line
+00:00 +91: test/core/line_tokenizer_test.dart: LineTokenizer fenced code blocks tilde fence
+00:00 +92: test/core/wiki_link_syntax_test.dart: parseWikiLinks empty target is rejected
+00:00 +93: test/core/line_tokenizer_test.dart: LineTokenizer list markers unordered list marker
+00:00 +94: test/editor/selection_manager_test.dart: SelectionManager initial state starts at origin with no selection
+00:00 +95: test/editor/selection_manager_test.dart: SelectionManager initial state starts at origin with no selection
+00:00 +96: test/editor/selection_manager_test.dart: SelectionManager initial state starts at origin with no selection
+00:00 +97: test/editor/selection_manager_test.dart: SelectionManager initial state starts at origin with no selection
+00:00 +98: test/editor/selection_manager_test.dart: SelectionManager initial state starts at origin with no selection
+00:00 +99: test/editor/selection_manager_test.dart: SelectionManager initial state starts at origin with no selection
+00:00 +100: test/editor/selection_manager_test.dart: SelectionManager initial state starts at origin with no selection
+00:00 +101: test/editor/selection_manager_test.dart: SelectionManager initial state starts at origin with no selection
+00:00 +102: test/editor/selection_manager_test.dart: SelectionManager initial state starts at origin with no selection
+00:00 +103: test/editor/selection_manager_test.dart: SelectionManager initial state starts at origin with no selection
+00:00 +104: test/editor/selection_manager_test.dart: SelectionManager initial state starts at origin with no selection
+00:00 +105: test/editor/selection_manager_test.dart: SelectionManager initial state starts at origin with no selection
+00:00 +106: test/editor/selection_manager_test.dart: SelectionManager initial state starts at origin with no selection
+00:00 +107: test/editor/selection_manager_test.dart: SelectionManager initial state starts at origin with no selection
+00:00 +108: test/editor/selection_manager_test.dart: SelectionManager initial state starts at origin with no selection
+00:00 +109: test/editor/selection_manager_test.dart: SelectionManager initial state starts at origin with no selection
+00:00 +110: test/editor/selection_manager_test.dart: SelectionManager initial state starts at origin with no selection
+00:00 +111: test/editor/selection_manager_test.dart: SelectionManager initial state starts at origin with no selection
+00:00 +112: test/editor/selection_manager_test.dart: SelectionManager initial state starts at origin with no selection
+00:00 +113: test/editor/undo_redo_manager_test.dart: UndoRedoManager basic initially cannot undo or redo
+00:00 +114: test/editor/undo_redo_manager_test.dart: UndoRedoManager basic initially cannot undo or redo
+00:00 +115: test/editor/undo_redo_manager_test.dart: UndoRedoManager basic initially cannot undo or redo
+00:00 +116: test/editor/undo_redo_manager_test.dart: UndoRedoManager basic initially cannot undo or redo
+00:00 +117: test/editor/undo_redo_manager_test.dart: UndoRedoManager basic initially cannot undo or redo
+00:00 +118: test/editor/undo_redo_manager_test.dart: UndoRedoManager basic initially cannot undo or redo
+00:00 +119: test/editor/undo_redo_manager_test.dart: UndoRedoManager basic initially cannot undo or redo
+00:00 +120: test/editor/undo_redo_manager_test.dart: UndoRedoManager basic initially cannot undo or redo
+00:00 +121: test/editor/undo_redo_manager_test.dart: UndoRedoManager basic initially cannot undo or redo
+00:00 +122: test/editor/undo_redo_manager_test.dart: UndoRedoManager basic initially cannot undo or redo
+00:00 +123: test/editor/undo_redo_manager_test.dart: UndoRedoManager basic initially cannot undo or redo
+00:00 +124: test/editor/undo_redo_manager_test.dart: UndoRedoManager basic initially cannot undo or redo
+00:00 +125: test/editor/selection_manager_test.dart: line movement moveUp preserves preferred column
+00:00 +126: test/editor/undo_redo_manager_test.dart: UndoRedoManager basic undo returns null when empty
+00:00 +127: test/editor/selection_manager_test.dart: line movement moveUp clamps to shorter line
+00:00 +128: test/editor/undo_redo_manager_test.dart: UndoRedoManager basic redo returns null when empty
+00:00 +129: test/editor/undo_redo_manager_test.dart: UndoRedoManager basic redo returns null when empty
+00:00 +130: test/editor/selection_manager_test.dart: line movement moveDown moves to next line
+00:00 +131: test/editor/undo_redo_manager_test.dart: UndoRedoManager single operation undo reverses an insert
+00:00 +132: test/editor/undo_redo_manager_test.dart: UndoRedoManager single operation undo reverses an insert
+00:00 +133: test/editor/undo_redo_manager_test.dart: UndoRedoManager single operation undo reverses an insert
+00:00 +134: test/editor/undo_redo_manager_test.dart: UndoRedoManager single operation undo reverses an insert
+00:00 +135: test/editor/undo_redo_manager_test.dart: UndoRedoManager single operation undo reverses an insert
+00:00 +136: test/editor/undo_redo_manager_test.dart: UndoRedoManager single operation undo reverses an insert
+00:00 +137: test/editor/selection_manager_test.dart: word movement moveWordLeft wraps to previous line at start
+00:00 +138: test/editor/selection_manager_test.dart: selectWordAt selects the word under the position
+00:00 +139: test/editor/selection_manager_test.dart: selectWordAt selects the word under the position
+00:00 +140: test/editor/undo_redo_manager_test.dart: UndoRedoManager deletion undo undo reverses a deletion
+00:00 +141: test/editor/undo_redo_manager_test.dart: UndoRedoManager deletion undo undo reverses a deletion
+00:00 +142: test/editor/selection_manager_test.dart: selectLine clamps out-of-bounds line
+00:00 +143: test/editor/undo_redo_manager_test.dart: UndoRedoManager merge consecutive single-char inserts within duration are merged
+00:00 +144: test/editor/undo_redo_manager_test.dart: UndoRedoManager merge consecutive single-char inserts within duration are merged
+00:00 +145: test/editor/undo_redo_manager_test.dart: UndoRedoManager merge consecutive single-char inserts within duration are merged
+00:00 +146: test/editor/undo_redo_manager_test.dart: UndoRedoManager merge consecutive single-char inserts within duration are merged
+00:00 +147: test/editor/selection_manager_test.dart: collapse collapse removes selection
+00:00 +148: test/editor/undo_redo_manager_test.dart: UndoRedoManager merge inserts separated by > 300ms are NOT merged
+00:00 +149: test/editor/selection_manager_test.dart: collapse collapseToStart moves to selection start
+00:00 +150: test/editor/undo_redo_manager_test.dart: UndoRedoManager merge newline breaks merge
+00:00 +151: test/editor/selection_manager_test.dart: collapse collapseToEnd moves to selection end
+00:00 +152: test/editor/undo_redo_manager_test.dart: UndoRedoManager redo cleared on new edit new edit after undo clears redo stack
+00:00 +153: test/editor/selection_manager_test.dart: afterEdit places cursor at end of new range
+00:00 +154: test/editor/undo_redo_manager_test.dart: UndoRedoManager multiple undo/redo undo then redo multiple operations
+00:00 +155: test/editor/undo_redo_manager_test.dart: UndoRedoManager clear clear empties both stacks
+00:00 +156: All tests passed!

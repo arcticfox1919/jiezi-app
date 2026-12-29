@@ -1,0 +1,20 @@
+name: mdora
+description: A high-performance Markdown editor for Flutter with WikiLink support.
+version: 0.1.0
+repository: https://github.com/aspect-apps/jiezi-app
+
+environment:
+  sdk: ^3.8.3
+  flutter: ">=3.32.0"
+
+dependencies:
+  characters: ^1.4.0
+  flutter:
+    sdk: flutter
+  markdown: ^7.3.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  test: ^1.24.0
